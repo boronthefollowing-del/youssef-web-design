@@ -1,8 +1,8 @@
-const CACHE = 'yh-design-v1';
+const CACHE = 'yh-design-v2';
 const ASSETS = [
   './', './index.html', './manifest.webmanifest',
   './icon-192.png', './icon-512.png',
-  './work-restaurant.png', './work-clinic.png', './work-fitness.png'
+  './work-restaurant.png', './work-clinic.png', './work-fitness.png', './work-master.png', './work-basma.png'
 ];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(ASSETS)).then(() => self.skipWaiting()));
