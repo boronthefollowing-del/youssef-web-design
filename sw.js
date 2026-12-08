@@ -1,4 +1,4 @@
-const CACHE = 'yh-design-v3';
+const CACHE = 'yh-design-v4';
 const ASSETS = [
   './', './index.html', './manifest.webmanifest',
   './icon-192.png', './icon-512.png',
